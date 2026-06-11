@@ -1,6 +1,6 @@
 # === CONFIGURATION ===
-SEND_START_HOUR = 22   # 24 hour clock
-SEND_END_HOUR = 23
+SEND_START_HOUR = 8   # 24 hour clock
+SEND_END_HOUR = 9
 DELAY_BETWEEN_EMAILS = 10
 MAX_EMAILS_PER_RUN = 300
 REMOVE_DUPLICATE_EMAILS = False # Toggle true to remove duplicate emails from the CSV keeping only first occurance.
